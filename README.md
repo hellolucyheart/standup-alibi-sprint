@@ -8,9 +8,9 @@ The funniest one-line excuse for missing the morning standup, as a deterministic
 
 The entry, in full:
 
-> My standing desk stood up for standup without me, so I'm letting it take the meeting — it has notes and better posture.
+> I missed standup because my standing desk stood up without me and took the meeting itself — it had notes, better posture, and no questions.
 
-One line, 119 characters. The joke turns on the furniture doing its job too well: the standing desk doesn't just stand, it *takes the meeting* — with notes and, insultingly, better posture than the person who was supposed to be there. Concrete, unexpected, and it lands in a single breath. No recycled cliches — no dog, no printer, no Wi-Fi, no alarm, no traffic, no oversleeping.
+One line, 139 characters. The joke turns on the furniture doing its job too well: the standing desk doesn't just stand, it *takes the meeting* — and the three-beat payoff keeps escalating: it brought notes, it has better posture, and it never asks a single question, making it a better colleague than the person who was supposed to be there. Concrete, unexpected, and it lands in a single breath. No recycled cliches — no dog, no printer, no Wi-Fi, no alarm, no traffic, no oversleeping.
 
 ## Run it
 

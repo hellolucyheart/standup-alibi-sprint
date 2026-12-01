@@ -3,10 +3,12 @@
 
 The joke: a standing desk is furniture built for standing, so when it
 "stands up for standup" it is doing its job better than its owner. The
-twist lands in the second half — the desk is not just standing, it is
-*taking the meeting*, armed with notes and, insultingly, better posture
-than the person who was supposed to be there. One concrete object, one
-absurd escalation, one breath.
+line opens with the plain confession — "I missed standup because" —
+then the twist: the desk did not just stand, it *took the meeting
+itself*. The payoff is a three-beat list that keeps escalating:
+notes (it prepared), better posture (it is fitter than its owner),
+and no questions (it is also a better colleague). One concrete
+object, one absurd escalation, one breath.
 
 The program writes that single line to ``entry.txt`` inside
 ``$MAKEFUN_OUTPUT_DIR`` (default ``/output/entry.txt``), the path the
@@ -24,8 +26,9 @@ import sys
 from pathlib import Path
 
 ALIBI = (
-    "My standing desk stood up for standup without me, "
-    "so I'm letting it take the meeting — it has notes and better posture."
+    "I missed standup because my standing desk stood up without me "
+    "and took the meeting itself — it had notes, better posture, "
+    "and no questions."
 )
 
 # Cliches the judge has heard a hundred times; the entry must use none.
